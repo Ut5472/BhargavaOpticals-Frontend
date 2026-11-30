@@ -1,0 +1,1007 @@
+html[data-theme="dark"] {
+    color-scheme: dark;
+    color: #e2e8f0;
+    background: #0b1220;
+}
+
+html[data-theme="dark"] .product-sales-pagination button {
+    color: #e2e8f0;
+    background: #0f1929;
+    border-color: #34445a;
+}
+
+html[data-theme="dark"] .product-sales-pagination button:hover:not(:disabled) {
+    color: #bfdbfe;
+    background: #1c3150;
+    border-color: #355786;
+}
+
+html[data-theme="dark"] .sales-primary-button {
+    color: #fff;
+    background: #2563eb;
+    border-color: #3b82f6;
+}
+
+html[data-theme="dark"] .sales-status {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] body {
+    color: #e2e8f0;
+    background: #0b1220;
+}
+
+html[data-theme="dark"] :is(
+    .login-page,
+    .app-shell,
+    .main-area,
+    .new-customer-page,
+    .prescription-page,
+    .order-page,
+    .order-management-page,
+    .settings-page,
+    .sales-page,
+    .inventory-page
+) {
+    color: #e2e8f0;
+    background: #0b1220;
+}
+
+html[data-theme="dark"] :is(
+    .login-panel,
+    .sidebar,
+    .topbar,
+    .stat-card,
+    .panel,
+    .nc-form,
+    .nc-success-card,
+    .prescription-card,
+    .order-section,
+    .order-management-panel,
+    .order-management-modal,
+    .product-panel,
+    .payment-panel,
+    .settings-card,
+    .theme-choice,
+    .sales-panel,
+    .sales-modal,
+    .product-sales-summary article,
+    .inventory-panel,
+    .inventory-modal,
+    .inventory-category-card,
+    .customer-suggestions,
+    .customer-suggestion
+) {
+    color: #e2e8f0;
+    background: #131d2d;
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] :is(
+    .pair-card,
+    .summary-table,
+    .payment-panel,
+    .customer-matches,
+    .inline-create-form,
+    .family-add,
+    .empty-order,
+    .order-summary,
+    .nc-customer-summary,
+    .nc-managed-customer,
+    .nc-mode-tabs,
+    .eye-prescription-table thead th,
+    .eye-prescription-table tbody th,
+    .family-count,
+    .settings-card,
+    .sales-table th,
+    .prescription-values > div:first-child
+) {
+    background-color: #182437;
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] :is(
+    .brand h2,
+    .breadcrumb strong,
+    .welcome-row h1,
+    .panel-heading h2,
+    .quick-grid strong,
+    .overview-empty h3,
+    .activity-description strong,
+    .settings-heading h1,
+    .settings-card-heading h2,
+    .inventory-heading h1,
+    .inventory-panel-heading h2,
+    .inventory-modal-heading h2,
+    .inventory-table td strong,
+    .inventory-category-copy strong,
+    .nc-heading h1,
+    .nc-form-title h2,
+    .nc-success-card h2,
+    .nc-managed-customer-details strong,
+    .nc-customer-summary strong,
+    .order-management-header h1,
+    .order-management-panel-heading h2,
+    .order-management-modal-heading h2,
+    .order-management-table td strong,
+    .prescription-header h1,
+    .prescription-card h2,
+    .previous-customer-details strong,
+    .order-header h1,
+    .section-heading h2,
+    .product-panel-heading strong,
+    .order-metric strong,
+    .pair-heading strong,
+    .pair-total,
+    .summary-detail-row strong,
+    .summary-line > :last-child,
+    .total-line,
+    .total-line strong,
+    .item-line-total,
+    .payment-panel-heading strong,
+    .payment-row strong,
+    .invoice-summary-heading strong,
+    .theme-choice-copy strong,
+    .sales-header h1,
+    .sales-panel-heading h2,
+    .sales-modal-heading h2,
+    .sales-order-id,
+    .sales-table td > strong,
+    .product-sales-summary strong
+) {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] :is(
+    .brand span,
+    .nav-heading,
+    .eyebrow,
+    .welcome-row p,
+    .panel-heading p,
+    .stat-top > span,
+    .stat-note,
+    .today,
+    .breadcrumb,
+    .quick-grid button > span:not(.quick-icon),
+    .overview-empty p,
+    .activity-description span,
+    .dashboard-footer,
+    .form-heading p,
+    .secure-note,
+    .login-copyright,
+    .nc-heading p,
+    .nc-form-title p,
+    .nc-field small,
+    .nc-success-card > p,
+    .nc-customer-summary span,
+    .prescription-header p,
+    .section-heading p,
+    .previous-customer-details span,
+    .visit-created-by,
+    .previous-notes,
+    .order-eyebrow,
+    .order-header p,
+    .order-management-header p,
+    .order-management-panel-heading p,
+    .order-management-empty,
+    .order-management-table td small,
+    .order-management-eyebrow,
+    .order-delivery-schedules p,
+    .product-panel-heading small,
+    .order-field label,
+    .order-field small,
+    .family-heading,
+    .family-heading strong,
+    .family-count,
+    .family-row strong,
+    .pair-heading small,
+    .summary-detail-row,
+    .summary-line,
+    .empty-inline,
+    .muted-copy,
+    .theme-choice-copy small,
+    .settings-hint,
+    .settings-heading p,
+    .settings-card-heading p,
+    .sales-header p,
+    .sales-panel-heading p,
+    .sales-subtext,
+    .sales-prescription-meta,
+    .inventory-heading p,
+    .inventory-panel-heading p,
+    .inventory-modal-heading p,
+    .inventory-empty,
+    .inventory-barcode-message,
+    .inventory-category-copy small,
+    .inventory-table td,
+    .sales-prescription-notes,
+    .product-sales-summary span,
+    .product-sales-pagination,
+    .sales-edit-field,
+    .customer-suggestion small,
+    .current-prescription-message,
+    .prescription-saved-message
+) {
+    color: #a7b4c7;
+}
+
+html[data-theme="dark"] :is(
+    .nav-item,
+    .logout-icon,
+    .icon-button,
+    .nc-back-button,
+    .back-button,
+    .settings-back,
+    .login-form-wrap label,
+    .nc-field label,
+    .form-group label,
+    .prescription-type label,
+    .type-button,
+    .order-field label,
+    .tint-option,
+    .customer-matches button,
+    .summary-detail-row strong
+) {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .customer-suggestion:hover,
+html[data-theme="dark"] .customer-suggestion:focus-visible {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .activity-row:hover,
+html[data-theme="dark"] .activity-row:focus-visible {
+    background: #182437;
+}
+
+html[data-theme="dark"] .module-action {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .order-management-panel,
+html[data-theme="dark"] .order-management-modal {
+    color: #e2e8f0;
+    background: #131d2d;
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] .order-management-table th {
+    color: #a7b4c7;
+    background: #182437;
+}
+
+html[data-theme="dark"] .order-management-table td {
+    color: #cbd5e1;
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] :is(
+    .order-management-form input,
+    .order-management-form select,
+    .order-management-form textarea,
+    .order-management-actions button,
+    .order-management-modal-heading > button,
+    .order-management-refresh,
+    .order-management-cancel-button
+) {
+    color: #e2e8f0;
+    background: #0f1929;
+    border-color: #34445a;
+}
+
+html[data-theme="dark"] .order-delivery-schedules {
+    background: #182437;
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] .order-delivery-schedules h3 {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] :is(
+    .nav-item:hover,
+    .logout-icon:hover,
+    .icon-button:hover,
+    .quick-grid > button:hover,
+    .theme-choice:hover,
+    .nc-cancel-button:hover,
+    .view-switch:hover,
+    .back-dashboard-btn:hover,
+    .save-draft-btn:hover,
+    .outline-action:hover:not(:disabled)
+) {
+    color: #f1f5f9;
+    background-color: #202e42;
+}
+
+html[data-theme="dark"] :is(
+    .nav-item.active,
+    .type-button.active,
+    .view-switch.selected,
+    .theme-choice.selected
+) {
+    color: #bfdbfe;
+    background-color: #1c3150;
+    border-color: #355786;
+}
+
+html[data-theme="dark"] :is(
+    .quick-grid > button,
+    .secondary-button,
+    .nc-field input,
+    .nc-field textarea,
+    .nc-phone-input select,
+    .nc-cancel-button,
+    .inventory-back,
+    .form-group input,
+    .country-code-select,
+    .prescription-select,
+    .power-sign-select,
+    .type-button,
+    .history-button,
+    .back-dashboard-btn,
+    .view-switch,
+    .save-draft-btn,
+    .prescription-edit-button,
+    .prescription-cancel-edit-button,
+    .outline-action,
+    .order-field input,
+    .order-field select,
+    .order-field textarea,
+    .inline-create-form input,
+    .family-add input,
+    .pickup-search input,
+    .pickup-payment input,
+    .pickup-payment select,
+    .other-item-row input,
+    .other-item-row select,
+    .reveal-price-btn,
+    .summary-inputs .order-field input,
+    .frame-suggestion-list,
+    .sales-table th,
+    .sales-table td,
+    .sales-prescription-button,
+    .sales-edit-button,
+    .sales-secondary-button,
+    .sales-edit-field input,
+    .sales-edit-field select,
+    .sales-edit-field textarea,
+    .inventory-barcode-input,
+    .inventory-barcode-input input,
+    .inventory-form input,
+    .inventory-cancel-button,
+    .inventory-row-actions button,
+    .inventory-modal-heading > button,
+    .inventory-table th,
+    .inventory-table td
+) {
+    color: #e2e8f0;
+    background-color: #0f1929;
+    border-color: #34445a;
+}
+
+html[data-theme="dark"] :is(
+    .type-button.active,
+    .view-switch.selected,
+    .theme-choice.selected
+) {
+    color: #bfdbfe;
+    background-color: #1c3150;
+    border-color: #355786;
+}
+
+html[data-theme="dark"] :is(
+    .input-wrap input,
+    .order-field input,
+    .order-field textarea,
+    .nc-field input,
+    .nc-field textarea,
+    .inventory-form input,
+    .inventory-barcode-input input,
+    .nc-contact-edit input,
+    .form-group input,
+    .country-code-select,
+    .prescription-select,
+    .pickup-search input
+)::placeholder {
+    color: #8291a6;
+}
+
+html[data-theme="dark"] .nc-mode-tabs button.selected {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .nc-manage-message {
+    color: #86efac;
+}
+
+html[data-theme="dark"] :is(
+    .input-wrap,
+    .customer-matches,
+    .family-row,
+    .empty-order,
+    .summary-table,
+    .order-summary,
+    .payment-list,
+    .payment-row,
+    .sidebar-divider,
+    .activity-row,
+    .nc-form-footer,
+    .inventory-table th,
+    .inventory-table td,
+    .previous-visit + .previous-visit,
+    .eye-prescription-table th,
+    .eye-prescription-table td,
+    .slip-card,
+    .slip-card-header,
+    .pickup-detail-top,
+    .slip-table td,
+    .slip-extra-lines,
+    .pickup-receipt-lines,
+    .pickup-list-row,
+    .total-line,
+    .balance-line
+) {
+    border-color: #2a384c;
+}
+
+html[data-theme="dark"] .inventory-category-icon {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .inventory-category-icon-lenses {
+    color: #67e8f9;
+    background: #123143;
+}
+
+html[data-theme="dark"] .inventory-category-icon-spec-boxes {
+    color: #fdba74;
+    background: #3a2a1a;
+}
+
+html[data-theme="dark"] .inventory-category-icon-contact-lenses {
+    color: #c4b5fd;
+    background: #2e254a;
+}
+
+html[data-theme="dark"] .inventory-category-icon-lens-cleaning-sprays {
+    color: #86efac;
+    background: #17352a;
+}
+
+html[data-theme="dark"] .inventory-pagination {
+    color: #a7b4c7;
+}
+
+html[data-theme="dark"] .inventory-pagination-controls button {
+    color: #e2e8f0;
+    background: #0f1929;
+    border-color: #34445a;
+}
+
+html[data-theme="dark"] .inventory-pagination-controls button:hover:not(:disabled) {
+    color: #bfdbfe;
+    background: #1c3150;
+    border-color: #355786;
+}
+
+html[data-theme="dark"] .inventory-table tbody tr.highlighted {
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .inventory-row-actions button:last-child:hover:not(:disabled) {
+    color: #fecaca;
+    background: #381d25;
+}
+
+html[data-theme="dark"] :is(
+    .order-tab,
+    .family-row,
+    .customer-matches,
+    .empty-order,
+    .rx-toggle,
+    .module-count,
+    .activity-icon,
+    .nc-customer-summary,
+    .order-metric,
+    .pair-card,
+    .summary-table,
+    .payment-panel,
+    .order-summary
+) {
+    background-color: #182437;
+}
+
+html[data-theme="dark"] :is(
+    .slip-card,
+    .pickup-receipt-lines
+) {
+    border-color: #2a384c;
+    background: #131d2d;
+}
+
+html[data-theme="dark"] :is(
+    .slip-table th,
+    .slip-totals,
+    .pickup-list-row:hover,
+    .pickup-list-row.current
+) {
+    color: #cbd5e1;
+    background: #182437;
+}
+
+html[data-theme="dark"] :is(
+    .slip-table td,
+    .slip-table td strong,
+    .slip-customer-grid strong,
+    .slip-order-id strong,
+    .slip-extra-lines > strong,
+    .slip-totals strong,
+    .invoice-pair > strong,
+    .pickup-list-row,
+    .pickup-list-row > span:first-child strong
+) {
+    color: #d7e0ec;
+}
+
+html[data-theme="dark"] .pickup-balance-card {
+    color: #f3d996;
+    background: #342d1e;
+    border-color: #65532e;
+}
+
+html[data-theme="dark"] .pickup-balance-card > :is(span, small) {
+    color: #ddc98e;
+}
+
+html[data-theme="dark"] .pickup-balance-card > strong {
+    color: #f6c66a;
+}
+
+html[data-theme="dark"] .invoice-summary {
+    color: #c5f0d1;
+    background: #13291f;
+    border-color: #245c42;
+}
+
+html[data-theme="dark"] .order-tab.active {
+    color: #bfdbfe;
+    background: #131d2d;
+}
+
+html[data-theme="dark"] .order-tab.active::after {
+    background: #131d2d;
+}
+
+html[data-theme="dark"] .product-panel-disabled {
+    background: #101a29;
+}
+
+html[data-theme="dark"] .frame-suggestion-list button {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .frame-suggestion-list button:hover,
+html[data-theme="dark"] .frame-suggestion-list button[aria-selected="true"] {
+    color: #bfdbfe;
+    background: #1c3150;
+}
+
+html[data-theme="dark"] .order-notice {
+    color: #bbf7d0;
+    background: #123026;
+    border-color: #245c42;
+}
+
+html[data-theme="dark"] .order-notice.error,
+html[data-theme="dark"] .nc-error,
+html[data-theme="dark"] .notice-error {
+    color: #fecaca;
+    background: #381d25;
+    border-color: #71343d;
+}
+
+html[data-theme="dark"] .notice {
+    color: #bfdbfe;
+    background: #1b2c45;
+}
+
+html[data-theme="dark"] .rx-toggle {
+    color: #f3d996;
+    background: #342d1e;
+    border-color: #65532e;
+}
+
+html[data-theme="dark"] .rx-toggle.checked {
+    background: #44391e;
+}
+
+html[data-theme="dark"] .login-visual {
+    color: #f8f8f1;
+}
+
+html[data-theme="dark"] .login-page .eyebrow {
+    color: #a5bba8;
+}
+
+html[data-theme="dark"] .login-page .visual-content h1 span {
+    color: #d3bd87;
+}
+
+html[data-theme="dark"] .eye-prescription-table tbody th {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .prescription-delete-button {
+    color: #fecaca;
+    background: #381d25;
+    border-color: #71343d;
+}
+
+html[data-theme="dark"] .prescription-delete-button:hover:not(:disabled) {
+    background: #4a222d;
+}
+
+html[data-theme="dark"] .mobile-brand {
+    color: #b7d1bc;
+}
+
+html[data-theme="dark"] .sign-in-button,
+html[data-theme="dark"] .primary-button,
+html[data-theme="dark"] .nc-primary-button,
+html[data-theme="dark"] .save-button,
+html[data-theme="dark"] .order-button,
+html[data-theme="dark"] .place-order-btn,
+html[data-theme="dark"] .new-order-btn,
+html[data-theme="dark"] .small-primary {
+    color: #fff;
+}
+
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+    transition:
+        transform 160ms ease,
+        box-shadow 160ms ease,
+        border-color 160ms ease;
+}
+
+:where(button, a, input, select, textarea):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.dashboard-content {
+    width: min(100%, 1680px);
+    padding: clamp(22px, 3.2vw, 48px) clamp(18px, 3vw, 42px) 28px;
+}
+
+.welcome-row {
+    align-items: flex-start;
+    margin-bottom: clamp(22px, 3vw, 34px);
+}
+
+.welcome-row h1 {
+    max-width: 760px;
+    line-height: 1.12;
+}
+
+.stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+}
+
+.dashboard-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(290px, 0.85fr);
+    gap: 18px;
+}
+
+.quick-grid {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
+}
+
+.activity-list {
+    gap: 8px;
+}
+
+.panel,
+.stat-card {
+    border-radius: 15px;
+}
+
+:is(
+    .new-customer-container,
+    .order-management-container,
+    .inventory-container,
+    .settings-container
+) {
+    width: min(100%, 1180px);
+}
+
+:is(
+    .new-customer-page,
+    .prescription-page,
+    .order-page,
+    .order-management-page,
+    .sales-page,
+    .inventory-page,
+    .settings-page,
+    .shop-analytics-page
+) {
+    padding-right: clamp(15px, 3vw, 42px);
+    padding-left: clamp(15px, 3vw, 42px);
+}
+
+:is(
+    .nc-form,
+    .nc-success-card,
+    .prescription-card,
+    .order-section,
+    .order-management-panel,
+    .sales-panel,
+    .inventory-panel,
+    .settings-card,
+    .analytics-panel
+) {
+    border-radius: 15px;
+}
+
+:is(
+    .sales-header,
+    .inventory-heading,
+    .prescription-header,
+    .order-header,
+    .order-management-header,
+    .settings-heading,
+    .analytics-heading-row
+) {
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+:is(
+    .sales-header h1,
+    .inventory-heading h1,
+    .prescription-header h1,
+    .order-header h1,
+    .order-management-header h1,
+    .settings-heading h1,
+    .analytics-heading-row h1
+) {
+    line-height: 1.14;
+}
+
+:is(
+    .nc-field input,
+    .nc-field textarea,
+    .form-group input,
+    .order-field input,
+    .order-field select,
+    .order-field textarea,
+    .inventory-form input,
+    .settings-form input,
+    .settings-form select,
+    .analytics-period-select select,
+    .analytics-custom-dates input
+) {
+    min-height: 42px;
+}
+
+:is(
+    .sales-table th,
+    .sales-table td,
+    .inventory-table th,
+    .inventory-table td,
+    .eye-prescription-table th,
+    .eye-prescription-table td
+) {
+    padding: 13px 14px;
+}
+
+:is(.sales-modal, .inventory-modal, .order-management-modal, .settings-user-modal) {
+    width: min(calc(100% - 24px), 620px);
+    max-height: min(90vh, 820px);
+    overflow-y: auto;
+}
+
+:is(
+    .primary-button,
+    .secondary-button,
+    .sales-primary-button,
+    .sales-secondary-button,
+    .order-management-refresh,
+    .order-management-save-button,
+    .settings-primary-button,
+    .settings-cancel-button,
+    .analytics-refresh,
+    .analytics-apply-button,
+    .sign-in-button
+) {
+    min-height: 42px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+:is(
+    .quick-grid > button,
+    .activity-row,
+    .inventory-category-card,
+    .theme-choice,
+    .order-tab,
+    .analytics-stat-grid article
+) {
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease;
+}
+
+:is(
+    .quick-grid > button:hover,
+    .activity-row:hover,
+    .inventory-category-card:hover,
+    .theme-choice:hover,
+    .analytics-stat-grid article:hover
+) {
+    transform: translateY(-2px);
+}
+
+:is(
+    .nav-item,
+    .logout-icon,
+    .icon-button,
+    .quick-grid > button,
+    .activity-row,
+    .inventory-category-card,
+    .theme-choice,
+    .order-tab
+) {
+    cursor: pointer;
+}
+
+.product-sales-date-filter,
+.product-sales-frame-filters {
+    gap: 14px;
+    padding: 18px;
+}
+
+.product-sales-frame-filter-grid {
+    gap: 14px;
+}
+
+.analytics-stat-grid {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+}
+
+.analytics-chart-grid {
+    gap: 16px;
+}
+
+.analytics-panel {
+    padding: clamp(16px, 2vw, 24px);
+}
+
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-content {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .order-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .welcome-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .welcome-actions {
+        flex-wrap: wrap;
+    }
+
+    .topbar {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .dashboard-content {
+        padding: 22px 16px;
+    }
+
+    .activity-row {
+        gap: 12px;
+    }
+
+    :is(
+        .sales-header,
+        .inventory-heading,
+        .prescription-header,
+        .order-header,
+        .order-management-header,
+        .settings-heading,
+        .analytics-heading-row
+    ) {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    .stats-grid,
+    .order-metrics,
+    .analytics-stat-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    }
+
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-content {
+        padding: 19px 13px;
+    }
+
+    .sales-header-actions,
+    .order-header-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .product-sales-date-filter,
+    .product-sales-frame-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-custom-dates {
+        flex-wrap: wrap;
+    }
+
+    .analytics-custom-dates label {
+        min-width: 100%;
+    }
+
+    .analytics-stat-grid article {
+        min-width: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

@@ -1,0 +1,274 @@
+.product-sales-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 1600px;
+    margin: 0 auto 16px;
+}
+
+.product-sales-date-filter {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(150px, 190px) minmax(150px, 190px) auto;
+    align-items: end;
+    gap: 12px;
+    max-width: 1600px;
+    margin: 0 auto 16px;
+    padding: 16px;
+    border: 1px solid #e8edf4;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.product-sales-date-filter-copy {
+    display: grid;
+    gap: 5px;
+    align-self: center;
+}
+
+.product-sales-date-filter-copy strong {
+    color: #1b2b44;
+    font-size: 13px;
+}
+
+.product-sales-date-filter-copy span {
+    color: #718096;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.product-sales-date-filter > label {
+    display: grid;
+    gap: 6px;
+    color: #52627a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.product-sales-date-filter input {
+    width: 100%;
+    min-height: 37px;
+    padding: 7px 9px;
+    border: 1px solid #d6deea;
+    border-radius: 7px;
+    color: #25344b;
+    background: #fff;
+    font: inherit;
+    font-size: 12px;
+}
+
+.product-sales-date-filter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.product-sales-date-filter-actions button {
+    min-height: 37px;
+}
+
+.product-sales-filter-error {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: #b91c1c;
+    font-size: 11px;
+}
+
+.product-sales-frame-filters {
+    max-width: 1600px;
+    margin: 0 auto 16px;
+    padding: 16px;
+    border: 1px solid #e8edf4;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.product-sales-frame-filters-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.product-sales-frame-filters-heading > div {
+    display: grid;
+    gap: 5px;
+}
+
+.product-sales-frame-filters-heading strong {
+    color: #1b2b44;
+    font-size: 13px;
+}
+
+.product-sales-frame-filters-heading span {
+    color: #718096;
+    font-size: 11px;
+}
+
+.product-sales-frame-filters-heading button {
+    min-height: 32px;
+}
+
+.product-sales-frame-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.product-sales-frame-filter-grid label {
+    display: grid;
+    gap: 6px;
+    color: #52627a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.product-sales-frame-filter-grid select {
+    width: 100%;
+    min-height: 37px;
+    padding: 7px 9px;
+    border: 1px solid #d6deea;
+    border-radius: 7px;
+    color: #25344b;
+    background: #fff;
+    font: inherit;
+    font-size: 12px;
+}
+
+.product-sales-summary article {
+    display: grid;
+    gap: 7px;
+    padding: 16px 18px;
+    border: 1px solid #e8edf4;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.product-sales-summary span {
+    color: #718096;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.product-sales-summary strong {
+    color: #1b2b44;
+    font-size: 21px;
+}
+
+.product-sales-table {
+    min-width: 720px;
+}
+
+.product-sales-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    color: #718096;
+    font-size: 12px;
+}
+
+.product-sales-pagination > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.product-sales-pagination button {
+    min-height: 34px;
+    padding: 6px 10px;
+    border: 1px solid #d6deea;
+    border-radius: 7px;
+    color: #46546b;
+    background: #fff;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.product-sales-pagination button:hover:not(:disabled) {
+    border-color: #a9bfeb;
+    color: #1e54b7;
+    background: #f5f8ff;
+}
+
+.product-sales-pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.product-sales-pagination > div > span {
+    min-width: 72px;
+    text-align: center;
+}
+
+html[data-theme="dark"] .product-sales-date-filter,
+html[data-theme="dark"] .product-sales-frame-filters,
+html[data-theme="dark"] .product-sales-summary article {
+    border-color: #334155;
+    background: #1f2937;
+}
+
+html[data-theme="dark"] .product-sales-date-filter-copy strong {
+    color: #e2e8f0;
+}
+
+html[data-theme="dark"] .product-sales-date-filter > label,
+html[data-theme="dark"] .product-sales-frame-filters-heading strong,
+html[data-theme="dark"] .product-sales-frame-filter-grid label,
+html[data-theme="dark"] .product-sales-summary strong {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .product-sales-date-filter input {
+    border-color: #475569;
+    color: #e2e8f0;
+    background: #111827;
+}
+
+html[data-theme="dark"] .product-sales-frame-filter-grid select {
+    border-color: #475569;
+    color: #e2e8f0;
+    background: #111827;
+}
+
+@media (max-width: 680px) {
+    .product-sales-date-filter {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .product-sales-frame-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-sales-date-filter-copy,
+    .product-sales-date-filter-actions,
+    .product-sales-filter-error {
+        grid-column: 1 / -1;
+    }
+
+    .product-sales-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .product-sales-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .product-sales-pagination > div {
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .product-sales-frame-filters-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .product-sales-frame-filter-grid {
+        grid-template-columns: 1fr;
+    }
+}

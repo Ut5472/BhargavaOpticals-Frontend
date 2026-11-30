@@ -1,0 +1,476 @@
+
+.new-customer-page {
+    min-height: 100vh;
+    padding: 32px 24px;
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+.new-customer-container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.nc-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 28px;
+}
+
+.nc-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.nc-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    background: #e8efff;
+    color: #3158b7;
+}
+
+.nc-heading h1 {
+    margin: 0 0 5px;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.nc-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.nc-form,
+.nc-success-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.nc-form-title {
+    margin-bottom: 26px;
+}
+
+.nc-form-title h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+}
+
+.nc-form-title p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.nc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.nc-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.nc-field label span {
+    color: #dc2626;
+}
+
+.nc-field input,
+.nc-field textarea,
+.nc-phone-input select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #1e293b;
+    font: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.nc-field textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.nc-field input:focus,
+.nc-field textarea:focus,
+.nc-phone-input select:focus {
+    border-color: #456bd0;
+    box-shadow: 0 0 0 3px rgba(69, 107, 208, 0.12);
+}
+
+.nc-phone-input {
+    display: grid;
+    grid-template-columns: minmax(135px, 190px) 1fr;
+    gap: 10px;
+}
+
+.nc-field small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.nc-error {
+    padding: 12px 14px;
+    margin: 8px 0 20px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 13px;
+}
+
+.nc-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.nc-primary-button,
+.nc-secondary-button,
+.nc-cancel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.nc-primary-button {
+    border: 1px solid #3158b7;
+    background: #3158b7;
+    color: #fff;
+}
+
+.nc-primary-button:hover:not(:disabled) {
+    background: #25479b;
+}
+
+.nc-primary-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.nc-cancel-button {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #475569;
+}
+
+.nc-cancel-button:hover {
+    background: #f8fafc;
+}
+
+.nc-success-card {
+    text-align: center;
+}
+
+.nc-success-icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 14px;
+    color: #16a34a;
+}
+
+.nc-success-card h2 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.nc-success-card > p {
+    margin: 0 0 26px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.nc-customer-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f8fafc;
+    text-align: left;
+}
+
+.nc-customer-summary div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.nc-customer-summary span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.nc-customer-summary strong {
+    overflow-wrap: anywhere;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nc-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.nc-secondary-button {
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.nc-add-another {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 22px;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    color: #3158b7;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nc-mode-tabs {
+    display: flex;
+    gap: 8px;
+    margin: -8px 0 20px;
+    padding: 4px;
+    width: fit-content;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #eef2f8;
+}
+
+.nc-mode-tabs button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 7px;
+    color: #475569;
+    background: transparent;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.nc-mode-tabs button.selected {
+    color: #1e3a8a;
+    background: #fff;
+    box-shadow: 0 1px 3px #0f172a1a;
+}
+
+.nc-manage-search {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.nc-manage-search .nc-field {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.nc-manage-search .nc-primary-button {
+    min-height: 46px;
+    white-space: nowrap;
+}
+
+.nc-manage-message {
+    margin: 12px 0;
+    color: #166534;
+    font-size: 13px;
+}
+
+.nc-managed-customer-list {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.nc-managed-customer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.nc-managed-customer-details {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+}
+
+.nc-managed-customer-details strong {
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.nc-managed-customer-details span,
+.nc-managed-customer-details small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.nc-managed-actions,
+.nc-contact-edit {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nc-managed-actions button,
+.nc-contact-edit button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #334155;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nc-managed-actions .nc-delete-action {
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+.nc-managed-actions button:disabled,
+.nc-contact-edit button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.nc-contact-edit input {
+    min-height: 36px;
+    width: 190px;
+    padding: 7px 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    color: #1e293b;
+    font: inherit;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .new-customer-page {
+        padding: 22px 14px;
+    }
+
+    .nc-form,
+    .nc-success-card {
+        padding: 20px;
+    }
+
+    .nc-phone-input {
+        grid-template-columns: 1fr;
+    }
+
+    .nc-customer-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .nc-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .nc-form-footer button {
+        width: 100%;
+    }
+
+    .nc-actions {
+        flex-direction: column;
+    }
+
+    .nc-actions button {
+        width: 100%;
+    }
+
+    .nc-mode-tabs {
+        width: 100%;
+    }
+
+    .nc-mode-tabs button {
+        flex: 1;
+        justify-content: center;
+        padding-inline: 8px;
+    }
+
+    .nc-manage-search,
+    .nc-managed-customer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .nc-manage-search .nc-primary-button {
+        width: 100%;
+    }
+
+    .nc-managed-actions,
+    .nc-contact-edit {
+        justify-content: flex-start;
+    }
+
+    .nc-contact-edit input {
+        width: 100%;
+    }
+}
